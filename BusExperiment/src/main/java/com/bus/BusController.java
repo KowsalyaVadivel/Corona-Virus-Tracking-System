@@ -253,7 +253,7 @@ public class BusController {
 				return "redirect:/home";
 
 			} else {
-				System.out.println("ye date current date se pahle ki date hai");
+				System.out.println("This date is earlier than the current date");
 				return "redirect:/booking-seat?movieName=" + movieName;
 
 			}
@@ -292,7 +292,7 @@ public class BusController {
 				return "redirect:/home";
 
 			} else {
-				System.out.println("ye date current date se pahle ki date hai");
+				System.out.println("This date is earlier than the current date");
 				return "redirect:/booking-seat?movieName=" + movieName;
 
 			}
